@@ -1,0 +1,71 @@
+{
+  "description": "Catálogo de retos diarios. Cada madrugada el backend asigna uno al azar a cada usuario activo y lo guarda en users/{userId}.dailyChallenge.",
+  "challenges": [
+    {
+      "id": "combat_jab_100",
+      "title": "100 Jabs de Precisión",
+      "pillar": "combat",
+      "difficulty": "facil",
+      "type": "reps",
+      "target": 100,
+      "unit": "golpes",
+      "xpReward": 50,
+      "description": "Lanza 100 jabs frente al espejo enfocándote en regresar siempre la guardia."
+    },
+    {
+      "id": "combat_slip_drill",
+      "title": "Esquives en Cadena",
+      "pillar": "combat",
+      "difficulty": "media",
+      "type": "duration",
+      "target": 180,
+      "unit": "segundos",
+      "xpReward": 80,
+      "description": "3 minutos seguidos de slip izquierda-derecha siguiendo el ritmo del video guía."
+    },
+    {
+      "id": "conditioning_hiit_8min",
+      "title": "HIIT de Combate Exprés",
+      "pillar": "conditioning",
+      "difficulty": "media",
+      "type": "duration",
+      "target": 480,
+      "unit": "segundos",
+      "xpReward": 90,
+      "description": "8 minutos de circuito: burpees, sprawls y rodillas al pecho."
+    },
+    {
+      "id": "conditioning_kb_swings",
+      "title": "150 Swings de Kettlebell",
+      "pillar": "conditioning",
+      "difficulty": "dificil",
+      "type": "reps",
+      "target": 150,
+      "unit": "repeticiones",
+      "xpReward": 110,
+      "description": "Fuerza funcional de cadera y espalda baja, base de la potencia de golpe."
+    },
+    {
+      "id": "mind_reflex_dots",
+      "title": "Reflejos: Puntos Reactivos",
+      "pillar": "mindRecovery",
+      "difficulty": "facil",
+      "type": "duration",
+      "target": 120,
+      "unit": "segundos",
+      "xpReward": 60,
+      "description": "Toca los puntos que se iluminan en pantalla lo más rápido posible durante 2 minutos."
+    },
+    {
+      "id": "mind_mobility_flow",
+      "title": "Flow de Movilidad Post-Entreno",
+      "pillar": "mindRecovery",
+      "difficulty": "facil",
+      "type": "duration",
+      "target": 600,
+      "unit": "segundos",
+      "xpReward": 40,
+      "description": "10 minutos de movilidad de cadera, hombros y cuello para acelerar la recuperación."
+    }
+  ]
+}

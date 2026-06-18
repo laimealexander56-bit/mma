@@ -1,0 +1,85 @@
+{
+  "description": "Catálogo maestro de rangos. Vive como código fuente aquí y se sube una vez a Firestore en config/levels para que el cliente (Flutter/React Native) lo pueda leer y cachear sin tener que llamar a una Cloud Function cada vez.",
+  "ranks": [
+    {
+      "id": 1,
+      "name": "Novato de Calle",
+      "minXP": 0,
+      "maxXP": 499,
+      "badgeIcon": "rank_01_novato",
+      "colorHex": "#8D6E63",
+      "trainerMessage": "Todo peleador empezó sin saber poner la guardia. Hoy aprendes la base.",
+      "unlocks": ["Tutorial: guardia y postura básica", "Shadowboxing nivel 1 (3 rounds)"]
+    },
+    {
+      "id": 2,
+      "name": "Aprendiz de Esquina",
+      "minXP": 500,
+      "maxXP": 1199,
+      "badgeIcon": "rank_02_aprendiz",
+      "colorHex": "#79705A",
+      "trainerMessage": "Ya sientes el ritmo del combo. Ahora toca afinar el esquive.",
+      "unlocks": ["Microlearning: head movement básico", "HIIT de combate nivel 1"]
+    },
+    {
+      "id": 3,
+      "name": "Guerrero de Gimnasio",
+      "minXP": 1200,
+      "maxXP": 2499,
+      "badgeIcon": "rank_03_guerrero",
+      "colorHex": "#5C6BC0",
+      "trainerMessage": "El gimnasio ya te respeta. Vamos a exigirle más al cuerpo.",
+      "unlocks": ["Combinaciones 1-2-3 avanzadas", "Fuerza funcional con kettlebell"]
+    },
+    {
+      "id": 4,
+      "name": "Competidor Amateur",
+      "minXP": 2500,
+      "maxXP": 4999,
+      "badgeIcon": "rank_04_competidor",
+      "colorHex": "#42A5F5",
+      "trainerMessage": "Empiezas a pensar como peleador, no solo a golpear al aire.",
+      "unlocks": ["Juego de piernas: ángulos de salida", "Retos diarios de precisión"]
+    },
+    {
+      "id": 5,
+      "name": "Profesional Regional",
+      "minXP": 5000,
+      "maxXP": 8999,
+      "badgeIcon": "rank_05_profesional",
+      "colorHex": "#FFA726",
+      "trainerMessage": "Disciplina de profesional. Cuerpo y mente ya entrenan juntos.",
+      "unlocks": ["Circuitos HIIT de combate nivel 2", "Rutinas de movilidad avanzadas"]
+    },
+    {
+      "id": 6,
+      "name": "Contendiente Nacional",
+      "minXP": 9000,
+      "maxXP": 14999,
+      "badgeIcon": "rank_06_contendiente",
+      "colorHex": "#EF5350",
+      "trainerMessage": "Estás en un nivel donde pocos llegan. Cuida la recuperación, no solo el ataque.",
+      "unlocks": ["Ejercicios de reflejos cronometrados", "Combinaciones de salida de alto nivel"]
+    },
+    {
+      "id": 7,
+      "name": "Elite Mundial",
+      "minXP": 15000,
+      "maxXP": 24999,
+      "badgeIcon": "rank_07_elite",
+      "colorHex": "#AB47BC",
+      "trainerMessage": "Físico, técnica y mente trabajando como una sola pieza.",
+      "unlocks": ["HIIT de combate nivel 3", "Microlearning de timing y feintas"]
+    },
+    {
+      "id": 8,
+      "name": "Nivel Topuria",
+      "minXP": 25000,
+      "maxXP": null,
+      "badgeIcon": "rank_08_topuria",
+      "colorHex": "#212121",
+      "trainerMessage": "Dominio total. Ahora entrenas para no perder lo que ganaste.",
+      "unlocks": ["Todos los módulos desbloqueados", "Modo Mentalidad de Campeón"]
+    }
+  ]
+}

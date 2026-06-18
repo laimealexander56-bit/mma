@@ -1,0 +1,31 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    match /users/{userId} {
+      allow read: if request.auth != null && request.auth.uid == userId;
+
+      // El usuario puede crear su propio documento al registrarse.
+      allow create: if request.auth != null && request.auth.uid == userId;
+
+      // El cliente puede actualizar datos propios (avatar, peso, etc.) pero
+      // NO puede tocar "progression" ni "achievements" directamente: esos
+      // campos solo cambian a través de las Cloud Functions (Admin SDK, que
+      // no pasa por estas reglas). Así evitamos que alguien se autoasigne
+      // "Nivel Topuria" editando el documento desde la app.
+      allow update: if request.auth != null
+                    && request.auth.uid == userId
+                    && request.resource.data.progression == resource.data.progression
+                    && request.resource.data.achievements == resource.data.achievements;
+
+      allow delete: if false;
+    }
+
+    // Catálogos de solo lectura (rangos, retos diarios).
+    match /config/{document=**} {
+      allow read: if request.auth != null;
+      allow write: if false;
+    }
+  }
+}

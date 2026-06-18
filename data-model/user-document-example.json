@@ -1,0 +1,36 @@
+{
+  "profile": {
+    "userId": "u_3f8a9c21",
+    "displayName": "Marco Reyes",
+    "email": "marco.reyes@example.com",
+    "avatarUrl": null,
+    "createdAt": "2026-03-02T14:21:00.000Z",
+    "physicalData": {
+      "weightKg": 78.5,
+      "heightCm": 178,
+      "weightClass": "Peso Pluma"
+    }
+  },
+  "progression": {
+    "totalXP": 1340,
+    "currentRankId": 3,
+    "streak": {
+      "currentStreakDays": 6,
+      "longestStreakDays": 14,
+      "lastActivityDate": "2026-06-17",
+      "freezesAvailable": 1
+    },
+    "stats": {
+      "combat": { "xp": 720, "level": 4 },
+      "conditioning": { "xp": 410, "level": 3 },
+      "mindRecovery": { "xp": 210, "level": 3 }
+    }
+  },
+  "dailyChallenge": {
+    "challengeId": "conditioning_hiit_8min",
+    "assignedDate": "2026-06-18",
+    "completed": false,
+    "xpReward": 90
+  },
+  "achievements": ["first_workout", "streak_7_dias", "combo_master_basico"]
+}
